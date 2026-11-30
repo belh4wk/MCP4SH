@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.14.1",
+  "version": "1.1.19",
   "channel": "stable",
   "archived": false,
-  "releaseNotesUrl": "https://github.com/belh4wk/MCP4SH/releases/tag/1.1.14.1.1",
+  "releaseNotesUrl": "https://github.com/belh4wk/MCP4SH/releases/tag/v1.1.19",
   "installer": {
-    "fileName": "MCP4SH_v1.1.14.1_Setup.exe",
-    "url": "https://raw.githubusercontent.com/belh4wk/MCP4SH/main/installer/MCP4SH_v1.1.14.1_Setup.exe",
-    "sha256": "53594E73099001F4D09F8723E044C79631E50369AAA950BD5B31DC6AC4B8A514"
+    "fileName": "MCP4SH_v1.1.19_Setup.exe",
+    "url": "https://github.com/belh4wk/MCP4SH/releases/download/v1.1.19/MCP4SH_v1.1.19_Setup.exe",
+    "sha256": "0EE61FDFC2AD92A85358E8B9CEA17B9D143EE06A359AA2D741CD1D69CEE8D180"
   },
   "contentManifestUrl": "https://raw.githubusercontent.com/belh4wk/MCP4SH/main/content.json"
 }
